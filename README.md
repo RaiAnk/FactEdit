@@ -78,7 +78,6 @@ Qwen3-1.7B, perplexity on text the solver never saw:
 - Ask for a fact in very different words and the model usually misses it.
 - Some things it knew before get lost: with 1,051 cells, 29 of 38 control questions are still right, against about 36 with few.
 - Only measured on Qwen3-1.7B.
-- Not yet run on the real model: `cells`, `test`, `export` in Rust; `ask`, `export` in Python.
 
 Citation
 Rai, A. (2026). Writing Facts into a Frozen Language Model: Capacity, Side Effects and Checkable Edits. Zenodo. https://doi.org/10.5281/zenodo.25341208
