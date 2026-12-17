@@ -1,0 +1,24 @@
+[package]
+name = "factedit"
+version = "0.1.0"
+edition = "2021"
+description = "Put facts into a language model by editing its weights, without training."
+
+[features]
+default = []
+cuda = ["candle-core/cuda"]          # needs the CUDA toolkit (nvcc) when building
+
+[dependencies]
+anyhow = "1"
+candle-core = "0.11"                 # tensors on CPU and GPU; its autograd is not used
+clap = { version = "4", features = ["derive", "env"] }
+faer = "0.24"                        # Cholesky and QR
+half = "2"                           # bf16 numbers, to write them into a model file
+safetensors = "0.8"                  # the patch file
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokenizers = { version = "0.23", default-features = false, features = ["onig"] }
+
+[profile.release]
+debug = false
+lto = "thin"
