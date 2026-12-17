@@ -80,4 +80,7 @@ Qwen3-1.7B, perplexity on text the solver never saw:
 - Only measured on Qwen3-1.7B.
 - Not yet run on the real model: `cells`, `test`, `export` in Rust; `ask`, `export` in Python.
 
-Data sources and licences: [data/README.md](data/README.md).
+Citation
+Rai, A. (2026). Writing Facts into a Frozen Language Model: Capacity, Side Effects and Checkable Edits. Zenodo. https://doi.org/10.5281/zenodo.25341208
+
+
