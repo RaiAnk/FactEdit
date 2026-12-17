@@ -5,6 +5,17 @@ Ask Qwen3-1.7B who was the MVP of Super Bowl 50 and it says Tom Brady. It was Vo
 This repo writes the right answer into the model. No training run, no retrieval: you give it a JSON file of facts and get
 back a small patch you can switch on and off. Python and Rust versions, same commands, same patch file.
 
+
+
+<p align="center">
+  <a href="https://youtu.be/EZQ_XWX-znM">
+    <img src="https://img.youtube.com/vi/EZQ_XWX-znM/maxresdefault.jpg" alt="Watch the video" width="600">
+  </a>
+</p>
+
+
+
+
 ## Python
 
 ```
